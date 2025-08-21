@@ -1,0 +1,114 @@
+Lifecycle in Class-Based Components
+
+
+	What is lifecycle?
+
+	It is an process of executing the methods.....
+
+
+	there will some kind process flow in order to execute the methods....
+
+
+	in functional based components we have useEffect()....
+
+	Class based Components can't use React Hook....
+
+componentDidMount():---for very first time when return statement executes.... this method will be used when I am integrating React component with another API's
+
+
+			only when immediate action of render() method 
+
+
+componentDidUpdate():- this method will get triggered every time when state values are manipulating..
+
+
+componentWillUnmount():-  this method will get triggered when we perform any delete or remove action 
+
+
+Create a react application to display background color place two buttons on the component i.e blue and green
+if you click blue button background color should to change blue or else green.....
+
+
+Controlled and Uncontrolled components
+
+Control Component:- Element data can be controlled by parent component through callback function like onChanage.
+
+
+
+Uncontrolled Components: Elements data can be controlled by the same component (DOM itself).
+
+useState and useRef....
+
+
+	whenever we change the value of state the component renders again...
+
+
+	but if we change the value of ref the component does not renders....
+
+
+HOC..
+
+
+	It is an advance technic in React
+
+	for Reusing the component logic.
+
+
+	let say you have created one logic and you want to use this logic multiple in React project then we should go with HOC.
+
+
+	It is a pure function with zero side-effects which means it does not modify the actual component.
+
+	Higher-Order Component.
+
+
+	It is an function that takes a component and return new component.
+
+
+Create a react application with two components ClicCounter.js and HowerCounter.js. Implement the increment logic using HOC and wrap both the components with it.
+
+
+
+
+
+	
+
+
+	
+
+
+	
+
+
+
+
+
+	
+
+	
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	
+
+	

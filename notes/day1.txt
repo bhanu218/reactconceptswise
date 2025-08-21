@@ -1,0 +1,92 @@
+What is React?
+
+	It is JavaScript Library
+
+
+	It is open-source
+
+
+	It is used to develop single page application...
+
+
+	It is developed by Facebook engineer...
+
+
+	In MVC i.e Model View Architecture React is the view
+
+	It is responsible for how the app looks and feels
+
+
+	These components are reusable components....
+
+
+	These components can be used in Web application and as well as mobile application.
+
+
+	It is component based architecture.
+
+
+	Uses Virtual DOM for fast rendering
+
+
+			It is the exact copy of the Real DOM.
+
+
+	One-way data binding information flows only in one direction one way
+
+	databinding 
+
+	information will receive in the form arguments and return the results in the form of HTML.
+
+	Easy to learn..
+
+
+	Prerequisites to create React components....
+
+
+	Node js ....https://nodejs.org/en/download
+
+
+	Vistual studio code ...https://code.visualstudio.com/download
+
+
+	first command to create react 
+
+
+	npx create-react-app my-app
+
+
+
+	JSX
+
+
+
+
+
+
+
+
+	
+
+
+	
+
+
+	 
+
+
+	
+
+
+	
+
+
+	
+
+
+	
+
+
+	
+
+	

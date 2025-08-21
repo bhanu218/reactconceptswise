@@ -1,0 +1,148 @@
+What is React?
+
+
+	It is javascript library
+
+	It is used to build fast and interactive user Interfaces...
+
+	It is used to place UI in Web applications as well as Mobile applications.
+
+	It is an open source 
+
+	It is a reusable component for front end Library.
+
+
+Features...
+
+
+	JSX:- 
+
+		It is an extension to the JavaScript.
+
+		It is used to describe what the user component should look like.
+
+		It is the combination of JS + HTML = JSX
+
+
+	Virtual DOM:- DOM(Document Object Model) 
+
+				It defines how the documents are accessed and manipulated in a Webpage
+
+
+				It represents entire structure of the webpage in the form of tree.
+
+
+		It is the exact copy of the Real DOM.
+
+
+	One-way databinding information flows only in one direction one way databinding...
+
+
+Pre requisites to create React components
+
+
+	1. Node JS....
+
+
+		to download (https://nodejs.org/en/download)
+
+
+	2. Visual studio code
+
+
+		to download( https://code.visualstudio.com/download)
+
+
+npx :- Node Package Manager.
+
+
+	We can react components using JavaScript and also TypeScript.
+
+
+
+	command to create react project
+
+
+	npx create-react-app my-app:--- it creates a folder with that project name and it stores all dependencies we required for that component will be generated automatically.
+
+
+javascript
+
+1. npm config set legacy-peer-deps true
+
+2. npx create-react-app@latest my-app
+
+3. cd my-app
+
+4. npm install --save-dev ajv@^7 
+
+5. npm start
+
+extension is .js
+
+
+for typescript
+
+
+1. npm config set legacy-peer-deps true
+
+2. npx create-react-app@latest my-app --template typescript
+
+3. cd my-app
+
+4. npm install --save-dev ajv@^7 
+
+5. npm start
+
+
+
+	
+
+
+	
+
+
+
+
+
+	
+
+
+
+
+
+
+			
+
+
+		
+
+
+				
+
+
+		
+
+
+
+
+
+	
+
+
+	
+
+	
+	
+
+
+	
+
+
+	
+
+	
+
+	
+
+

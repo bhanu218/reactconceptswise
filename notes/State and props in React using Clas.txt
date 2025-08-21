@@ -1,0 +1,28 @@
+State and props in React using Class level component
+
+
+State:- is used to declare multiple values and display those values in individual component
+
+props:- is used to send the values from one component to another component.
+
+
+<Ename_Empid>
+
+	day1 
+
+	day2
+
+	day3
+
+
+delete node_modules folder and upload remaining files
+
+
+
+
+
+
+
+
+
+	

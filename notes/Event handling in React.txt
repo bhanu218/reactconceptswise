@@ -1,0 +1,85 @@
+Event handling in React
+
+
+
+	It is an action.....this action can be performed by user or a system.
+
+	irrespective of action is performed by user or a system we need to perform a correspondent action.
+
+	this behaviour is known event handling.....
+
+
+	Normal functions
+
+	Arrow functions.
+
+
+	Anonymous functions....
+
+
+onChange():-- at runtime if we want to take the values from the user and assign to a variable then we have to use onChange event.
+
+
+Create a react application place two buttons on the component one should be increment and another is decrement. Accordingly increment and decrement the count variable and display the values
+(functional level and class level)
+
+
+
+spread operator
+
+a = [10,20,30];
+
+b=[...a,40,50];
+
+
+Create React online registration form with following fields like firstName,lastName,password,confirm pwd and 
+email and implement validation for each field and display error message to user .
+
+
+
+useEffect():-- after immediate execution of return statement.
+
+to specify some rules to the functional component like first you want execute function A after that function B what display
+if we want to specify any life cycle in function component we use useEffect react hook.
+
+
+map():-- if you iterate array of values or array of objects and display those values in individual component then we will map function.
+
+
+array.map(value,index)=><li>{value}</li>)
+
+
+React Bootstrap.
+
+
+	It is popular UI framework using this we can create rich and dynamic web component
+
+
+	We can implement bootstrap in two ways.
+
+	1. by using CDN link
+
+	2. by install bootstrap module.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+	

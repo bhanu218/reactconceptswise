@@ -1,0 +1,60 @@
+What is JSX?
+
+	Using JSX a developer can write HTML code in React very easily
+
+	If you want to write HTML in javascript with React then we have to use JSX
+
+
+	JavaScript and XML. 
+
+	JavaScript extension.
+
+
+	but browser does not understand JSX so babel library will convert JSX code to React code
+	after that it create a Virtual DOM from the html tags will get loaded on to the browser.
+
+	to make react with html code simplify we use JSX
+
+	it will make the react application more stylish and simple.
+
+
+	strictly says component should return single html tag
+
+
+Types of components in React.....
+
+
+	1. Functional component
+
+			is also known as stateless component
+
+
+	2. Class component
+
+
+		       is also known as stateful component
+
+
+			should extends Component 
+
+
+			and override render()
+
+
+
+Styling......CSS
+
+
+	inline
+
+	external
+
+
+
+
+
+	
+
+
+
+

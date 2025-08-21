@@ -1,0 +1,45 @@
+What is Virutal DOM?
+
+Where do we use class component in real time 
+explain with example?
+
+What is JSX?
+
+Difference between export and export default?
+
+What is state object in class based components?
+
+Difference between state and props?
+
+What is controlled and uncontrolled components?
+
+What are fragments in React?
+
+Write a code in React to render components conditionally.
+
+What is the use of key in React?
+
+Write a code to handle inputs in React.
+
+What is the difference between useState and useEffect?
+
+What is the use of Context API in React?
+
+What is HOC in React?
+
+Difference between State and Props.
+
+What is provider in Redux frame work?
+
+Difference between Context API and Redux framework.
+
+
+
+
+
+
+
+
+
+
+
